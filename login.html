@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <title> Login</title>
+        <meta charset="utf_32_general_ci">
+        <meta name="view port" content="width=device-width">
+    </head>
+    <body style="background-image: url(fondo.2.jpeg);: center; 
+          background-position: center; 
+          background-repeat: no-repeat;
+          background-size: cover; 
+          background-attachment: fixed;" >
+        <script>
+            function usrpas(){if(document.X.txtusuario.value=="ruth" && document.X.txtpassword.value=="12345")
+                {
+                    window.location="sistema_ruth.html"
+                }
+                else{
+                    alert("Error en ususario o Contraseña. Intenta de nuevo.")
+                }
+                }
+                document.oncontextmenu=new Function("return false");
+        </script>
+        <center>
+            <image src=""><br>
+        </center><pre>
+            </pre>
+            <center>
+                <image src="WhatsApp Image 2026-05-12 at 7.03.54 PM-Photoroom.png" alt="funeraria_logo"  width="450" height="300">
+                    <form method="post" name="X">
+                        <input type="text" placeholder="usuario"name="txtusuario"/><br>
+                        <input type="password"placeholder="Contraseña" name="txtpassword"/><br>
+                        <input type="button" value="Entrar" onclick="usrpas()">
+                     </center>
+           </form>
+         </body>
+   </html>
